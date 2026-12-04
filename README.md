@@ -1,6 +1,5 @@
 # superstore-power-bi
 Power BI Superstore sales analysis dashboard
-![Dashboard preview](image.png)
 # E-Commerce Sales Analytics Dashboard
 
 An interactive Power BI report for exploring Superstore sales, profit, orders, products, and customers. The report includes pages for Executive Overview, Product Analysis, Advanced Analysis, Customer Analysis, and Customer Purchase History.
